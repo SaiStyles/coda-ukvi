@@ -28,7 +28,7 @@ uv sync
 
 **Use a coding agent — it makes a night-and-day difference (£0 extra API keys):** Open this folder in **Antigravity**, **Claude Code**, **Codex**, **Cursor**, or **Gemini CLI** (`AGENTS.md`, `CLAUDE.md`, and `GEMINI.md` are pre-wired) and talk in plain English:
 
-> *"Audit my UK spouse visa PDFs in `~/Downloads/visa_docs` for FLR(M) Category A, target date 2026-12-20, flag any 28-day or bank-statement traps, and build my `<5 MB` VFS bundle."*
+> *"Hey, I'm applying for a UK spouse visa next week. My payslips and bank statements are in `~/Downloads/visa` — can you check if anything is missing or wrong and bundle the PDFs for VFS?"*
 
 **Why a coding agent matters here:** Real UK payslips and bank statements are messy — scans, embedded images, weird tables, missing pages, and multi-employer splits. A strong vision-capable coding agent reads both `page_lines.json` and auto-rendered scan PNGs using the live `factory/` rule packs, spots document-level traps (like single-occupancy council tax or redacted sheets), and drives `./coda` end-to-end — while deterministic Python enforces the exact Appendix FM-SE math, Trust Gate verification, proof cropping, and `<5 MB` bundling. *(Without a coding agent, direct Ollama / BYOK OpenAI handles digital text PDFs only, or you must author `import-facts` JSON manually.)*
 
