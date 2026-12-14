@@ -30,6 +30,10 @@ uv sync
 
 > *"Hey, I'm applying for a UK spouse visa next week. My payslips and bank statements are in `~/Downloads/visa` — can you check if anything is missing or wrong and bundle the PDFs for VFS?"*
 
+Or get as specific as you need:
+
+> *"Audit `~/Downloads/case_42` for FLR(M) Category B + D (target date 2026-12-20, £18,600 transitional threshold). Verify 12-month employer history, 6-month savings floor, 28-day dates, and cohabitation bills — then export the cover letter, chase list, and `<6 MB` TLScontact bundle."*
+
 **Why a coding agent matters here:** Real UK payslips and bank statements are messy — scans, embedded images, weird tables, missing pages, and multi-employer splits. A strong vision-capable coding agent reads both `page_lines.json` and auto-rendered scan PNGs using the live `factory/` rule packs, spots document-level traps (like single-occupancy council tax or redacted sheets), and drives `./coda` end-to-end — while deterministic Python enforces the exact Appendix FM-SE math, Trust Gate verification, proof cropping, and `<5 MB` bundling. *(Without a coding agent, direct Ollama / BYOK OpenAI handles digital text PDFs only, or you must author `import-facts` JSON manually.)*
 
 Want a 10-second test drive on synthetic UK PDFs first? Run `./coda demo` (runs 14 generated PDFs through the real `ingest` → `import-facts` → Trust Gate pipeline; delete anytime with `./coda delete demo-flrm-cat-a --yes`).
