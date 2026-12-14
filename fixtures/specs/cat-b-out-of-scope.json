@@ -1,0 +1,26 @@
+{
+  "case_slug": "cat-b-out-of-scope",
+  "case_ref": "CODA-2026-0004",
+  "application_type": "Entry Clearance",
+  "target_app_date": "2026-12-10",
+  "threshold_amount": "29000.00",
+  "threshold_currency": "GBP",
+  "financial_category": "cat_f_self_employment",
+  "sponsor_name": "SYNTHETIC SPONSOR FOUR",
+  "applicant_name": "SYNTHETIC APPLICANT FOUR",
+  "employer": {
+    "name": "Bristol Biotech Ltd",
+    "start_date": "2026-08-01",
+    "employment_type": "Permanent full-time",
+    "gross_annual_salary": "36000.00",
+    "period_at_current_salary": "Since 1 August 2026",
+    "letter_date": "2026-12-01",
+    "on_headed_paper": true
+  },
+  "payslips": [
+    {"period": "2026-08", "pay_date": "2026-08-28", "gross": "3000.00", "net": "2385.00"},
+    {"period": "2026-09", "pay_date": "2026-09-28", "gross": "3000.00", "net": "2385.00"},
+    {"period": "2026-10", "pay_date": "2026-10-28", "gross": "3000.00", "net": "2385.00"},
+    {"period": "2026-11", "pay_date": "2026-11-28", "gross": "3000.00", "net": "2385.00"}
+  ]
+}

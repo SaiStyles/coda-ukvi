@@ -1,0 +1,68 @@
+# Plain-English UKVI Rule & Refusal Trap Reference Notes
+# Single source of truth for agent/user review under Appendix FM-SE.
+
+FRESHNESS_28_DAY:
+  title: "28-Day Financial Document Recency"
+  requirement: "Under Appendix FM-SE para 1(l), the latest payslip, matching bank statement, savings statement, and employer letter must be dated no earlier than 28 days before the online application submission date."
+  refusal_trap: "Submitting even 1 day late (day 29) triggers mandatory specified-evidence refusal unless evidential flexibility is exercised."
+  cure: "Obtain the latest month's payslip, updated bank statement covering that deposit, and a freshly dated employer letter within 28 days of submission."
+
+BANK_STATEMENT_AUTH_1AV:
+  title: "Electronic Bank Statement Authentication"
+  requirement: "Under Appendix FM-SE para 1(a)(v), bank statements must be on official bank stationery, OR electronic/online PDFs must either be stamped by the issuing bank on every page OR accompanied by a bank authenticity letter on official headed paper."
+  refusal_trap: "Unstamped downloaded PDFs from digital banks (Monzo, Starling, Chase) or high-street online banking are routinely refused as non-specified evidence."
+  cure: "Ask the client to get every page stamped in-branch OR request an official authenticity confirmation letter on bank headed stationery."
+
+CAT_A_EMPLOYER_LETTER_2B:
+  title: "Employer Confirmation Letter (4 Mandatory Items)"
+  requirement: "Appendix FM-SE para 2(b) mandates an employer letter on headed paper confirming: (1) employment & gross annual salary, (2) length of employment, (3) period paid at the current salary level, and (4) type of employment (permanent, fixed-term, or agency)."
+  refusal_trap: "HR letters frequently omit 'period paid at current salary level' or 'type of employment', causing automatic refusal."
+  cure: "Request a reissued letter on company headed paper explicitly stating all four para 2(b) points and dated within 28 days of filing."
+
+CAT_A_SALARIED_CALC_13A:
+  title: "Category A Salaried Income Calculation (Lowest of 6 Months)"
+  requirement: "Under Appendix FM-SE para 13(a), salaried employment held for 6+ months with the same employer is calculated strictly from the LOWEST monthly gross salary in the 6 consecutive months multiplied by 12."
+  refusal_trap: "Using a recent pay rise (or averaging 6 months) instead of the lowest month misstates qualifying income; missing a single consecutive month breaks Category A."
+  cure: "Confirm all 6 consecutive monthly payslips are present; if the lowest month falls below the MIR threshold, assess transitional £18,600 eligibility, wait until 6 months at the higher rate pass, or bridge the gap with Category D savings."
+
+CAT_A_NON_SALARIED_CALC_13A:
+  title: "Category A Non-Salaried Calculation (Hourly / Variable >= 6 Months)"
+  requirement: "Under Appendix FM-SE para 13(a), para 18(d) & para 18(e), non-salaried (hourly/shift/variable) employment held for 6+ months with the same employer is annualised strictly as (total gross pay over the 6 consecutive months ÷ 6) × 12."
+  refusal_trap: "Applying the salaried lowest-month formula (or including payslips outside the 6 consecutive months) distorts qualifying income."
+  cure: "Verify all 6 consecutive monthly payslips and matching bank deposits; any shortfall against MIR may be bridged with Category D cash savings."
+
+CAT_B_PART1_CURRENT_13B:
+  title: "Category B — Part 1 (Current Annualised Level at Application Date)"
+  requirement: "Under Appendix FM-SE para 13(b)(i) & para 15(a), applicants employed by their current employer for less than 6 months (or relying on Category B) must FIRST meet the threshold on their current gross annual salary at the date of application — or, for non-salaried work under para 18(f)(aa)–(bb), total current-employer gross income annualised over the exact period held (elapsed days × 365 when <6m, or ÷ 6 × 12 when held >=6m)."
+  refusal_trap: "For salaried Part 1, the employer letter's gross annual salary at the date of application must be corroborated by current payslip(s) (any pro-rated first payslip or unpaid-leave dip needs clear explanation). For non-salaried Part 1 under para 18(f), variable roles spanning 6+ months divide by 6 (including £0 months), while jobs held <6 months annualise over the actual period held — and you must ALSO pass Part 2."
+  cure: "Confirm the current employer letter and latest payslip reflect the qualifying rate; Category D cash savings MAY bridge a Part 1 shortfall (but NEVER Part 2 under para 15(b)(iv))."
+
+CAT_B_PART2_HISTORIC_12M_13B:
+  title: "Category B — Part 2 (Actual Gross Income Over Prior 12 Months)"
+  requirement: "Under Appendix FM-SE para 15(b)(i), actual gross employment income received across ALL employers in the 12 months immediately prior to the date of application must independently meet or exceed the MIR threshold."
+  refusal_trap: "CRITICAL UKVI TRAP (para 15(b)(iv)): Category D cash savings CANNOT be used to bridge a shortfall on Category B Part 2 (the historic 12-month limb) — relying on savings here triggers mandatory refusal."
+  cure: "Ensure every payslip and matching bank credit across all employers in the prior 12 months is uploaded; if 12-month actual gross is short, wait until 6 months with the current employer qualify under Category A."
+
+CAT_A_PAYSLIP_BANK_MATCH:
+  title: "Payslip Net Pay to Bank Deposit Reconciliation"
+  requirement: "Appendix FM-SE para 2(c) requires personal bank statements showing each corresponding net salary deposit across the specified period (6 consecutive months for Category A; 12 months across all relied-upon employers for Category B), and para 1(bb) requires formal employer payslips (or a signed senior-official authenticity letter on company headed paper for informal/electronic payslips)."
+  refusal_trap: "Unexplained discrepancies between net pay on a payslip and the bank credit (or a missing statement page hiding one deposit) invite refusal or verification delay."
+  cure: "Inspect the zoomed crop of the bank transaction line; obtain missing statement pages or an employer/payroll explanation letter for any deduction or split deposit."
+
+CAT_D_CASH_SAVINGS_11A:
+  title: "Category D Cash Savings (6-Month Continuous Floor & OANDA FX)"
+  requirement: "Under Appendix FM-SE para 11 & 11A (and Appendix FM E-ECP.3.1(b) / E-LTRP.3.1(b) / E-ILRP.1.3(1A)), personal/joint immediately accessible cash savings must remain continuously above the required floor for 6 full months with a signed source-of-funds declaration (unless transferred from 6m-held investments or property sale proceeds under para 11A(c)–(d)). Qualifying income = (lowest_balance - £16,000) / 2.5 (or / 1.0 for ILR). Foreign currency uses the OANDA spot rate on application date (para 1(f) & Appendix Finance FIN 1.1; FCDO CER for SYP/MNT/IRR under FIN 1.2–1.3)."
+  refusal_trap: "A single 1-day balance dip below £88,500 (for £29,000 MIR savings-only) resets the 6-month clock; third-party or non-immediate notice accounts are disallowed."
+  cure: "Verify the lowest daily balance line via the zoomed crop, enter the official OANDA spot rate if non-GBP, and confirm the signed source-of-funds declaration is enclosed."
+
+COHABITATION_FLRM_24M:
+  title: "FLR(M) & ILR/SET(M) 24-Month Cohabitation Spacing"
+  requirement: "Appendix FM E-LTRP.1.10 (and E-ILRP.1.3(1A) for ILR/SET(M)) + Home Office guidance expect 6 joint items (or 12 individual items — 6 per partner) from at least 3 independent official sources evenly spaced across the 24 months prior to application."
+  refusal_trap: "Clustering all bills into one year or leaving a >5-month gap at the start or end of the 24-month window weakens cohabitation proof."
+  cure: "Collect official address documents (council tax, utility, bank, HMRC, NHS, DVLA) filling every highlighted gap for both Applicant and Partner."
+
+OUT_OF_SCOPE_TRIAGE:
+  title: "Out-of-Scope Financial Category (Manual Assessment Required)"
+  requirement: "Coda automates deterministic math for Category A (salaried & non-salaried >= 6m), Category B (employment < 6m / 12-month history), and Category D (cash savings >= 6m), including permitted combinations. Category F/G (self-employed / company director), Adequate Maintenance, and unknown categories require bespoke manual calculation."
+  refusal_trap: "Using the wrong financial category (e.g. applying Category A salaried rules to hourly/variable pay or <6m tenure, or relying on Category F/G director accounts without specified CT600/tax evidence) produces invalid income figures."
+  cure: "If the client qualifies under Category A Non-Salaried or Category B, update the case category (`./coda update <slug> --category ...`) or simulate with `./coda audit <slug> --category ...`; otherwise complete the financial calculation manually while Coda sorts, checks quotes, and bundles under 5 MB."

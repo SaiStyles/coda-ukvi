@@ -1,0 +1,60 @@
+{
+  "case_slug": "cat-a-clean",
+  "case_ref": "CODA-2026-0001",
+  "application_type": "FLR(M)",
+  "target_app_date": "2026-12-10",
+  "threshold_amount": "29000.00",
+  "threshold_currency": "GBP",
+  "financial_category": "cat_a_salaried",
+  "sponsor_name": "SYNTHETIC SPONSOR ONE",
+  "applicant_name": "SYNTHETIC APPLICANT ONE",
+  "employer": {
+    "name": "Thames Engineering Ltd",
+    "start_date": "2023-03-01",
+    "employment_type": "Permanent full-time",
+    "gross_annual_salary": "31800.00",
+    "period_at_current_salary": "Since 1 April 2025",
+    "letter_date": "2026-12-02",
+    "on_headed_paper": true
+  },
+  "payslips": [
+    {"period": "2026-06", "pay_date": "2026-06-28", "gross": "2650.00", "net": "2145.40"},
+    {"period": "2026-07", "pay_date": "2026-07-28", "gross": "2650.00", "net": "2145.40"},
+    {"period": "2026-08", "pay_date": "2026-08-28", "gross": "2650.00", "net": "2145.40"},
+    {"period": "2026-09", "pay_date": "2026-09-28", "gross": "2650.00", "net": "2145.40"},
+    {"period": "2026-10", "pay_date": "2026-10-28", "gross": "2800.00", "net": "2250.40"},
+    {"period": "2026-11", "pay_date": "2026-11-28", "gross": "2800.00", "net": "2250.40"}
+  ],
+  "bank_statements": [
+    {
+      "bank_name": "HSBC UK",
+      "account_last4": "4821",
+      "statement_format": "official_stationery",
+      "is_stamped": true,
+      "has_bank_letter": false,
+      "statement_date": "2026-12-03",
+      "opening_balance": "4200.00",
+      "transactions": [
+        {"date": "2026-06-28", "desc": "THAMES ENG PAYROLL", "credit": "2145.40", "debit": "0.00"},
+        {"date": "2026-07-05", "desc": "RENT DIRECT DEBIT", "credit": "0.00", "debit": "1250.00"},
+        {"date": "2026-07-28", "desc": "THAMES ENG PAYROLL", "credit": "2145.40", "debit": "0.00"},
+        {"date": "2026-08-05", "desc": "RENT DIRECT DEBIT", "credit": "0.00", "debit": "1250.00"},
+        {"date": "2026-08-28", "desc": "THAMES ENG PAYROLL", "credit": "2145.40", "debit": "0.00"},
+        {"date": "2026-09-05", "desc": "RENT DIRECT DEBIT", "credit": "0.00", "debit": "1250.00"},
+        {"date": "2026-09-28", "desc": "THAMES ENG PAYROLL", "credit": "2145.40", "debit": "0.00"},
+        {"date": "2026-10-05", "desc": "RENT DIRECT DEBIT", "credit": "0.00", "debit": "1250.00"},
+        {"date": "2026-10-28", "desc": "THAMES ENG PAYROLL", "credit": "2250.40", "debit": "0.00"},
+        {"date": "2026-11-05", "desc": "RENT DIRECT DEBIT", "credit": "0.00", "debit": "1250.00"},
+        {"date": "2026-11-28", "desc": "THAMES ENG PAYROLL", "credit": "2250.40", "debit": "0.00"}
+      ]
+    }
+  ],
+  "cohabitation_items": [
+    {"date": "2025-01-15", "source": "Lambeth Council Tax", "joint": true, "address": "14 Oak Lane, London SE1 4AA"},
+    {"date": "2025-05-10", "source": "Thames Water", "joint": true, "address": "14 Oak Lane, London SE1 4AA"},
+    {"date": "2025-09-18", "source": "Octopus Energy", "joint": true, "address": "14 Oak Lane, London SE1 4AA"},
+    {"date": "2026-01-20", "source": "Lambeth Council Tax", "joint": true, "address": "14 Oak Lane, London SE1 4AA"},
+    {"date": "2026-05-22", "source": "Thames Water", "joint": true, "address": "14 Oak Lane, London SE1 4AA"},
+    {"date": "2026-10-12", "source": "Octopus Energy", "joint": true, "address": "14 Oak Lane, London SE1 4AA"}
+  ]
+}

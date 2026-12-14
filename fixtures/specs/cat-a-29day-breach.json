@@ -1,0 +1,48 @@
+{
+  "case_slug": "cat-a-29day-breach",
+  "case_ref": "CODA-2026-0002",
+  "application_type": "Entry Clearance",
+  "target_app_date": "2026-12-10",
+  "threshold_amount": "29000.00",
+  "threshold_currency": "GBP",
+  "financial_category": "cat_a_salaried",
+  "sponsor_name": "SYNTHETIC SPONSOR TWO",
+  "applicant_name": "SYNTHETIC APPLICANT TWO",
+  "employer": {
+    "name": "Midlands Logistics Ltd",
+    "start_date": "2024-02-01",
+    "employment_type": null,
+    "gross_annual_salary": "30000.00",
+    "period_at_current_salary": "Since 1 February 2024",
+    "letter_date": "2026-11-05",
+    "on_headed_paper": true
+  },
+  "payslips": [
+    {"period": "2026-06", "pay_date": "2026-06-25", "gross": "2500.00", "net": "2040.00"},
+    {"period": "2026-07", "pay_date": "2026-07-25", "gross": "2500.00", "net": "2040.00"},
+    {"period": "2026-08", "pay_date": "2026-08-25", "gross": "2500.00", "net": "2040.00"},
+    {"period": "2026-09", "pay_date": "2026-09-25", "gross": "2500.00", "net": "2040.00"},
+    {"period": "2026-10", "pay_date": "2026-10-25", "gross": "2500.00", "net": "2040.00"},
+    {"period": "2026-11", "pay_date": "2026-11-10", "gross": "2500.00", "net": "2040.00"}
+  ],
+  "bank_statements": [
+    {
+      "bank_name": "Monzo Bank",
+      "account_last4": "9012",
+      "statement_format": "electronic_pdf",
+      "is_stamped": false,
+      "has_bank_letter": false,
+      "statement_date": "2026-11-10",
+      "opening_balance": "1500.00",
+      "transactions": [
+        {"date": "2026-06-25", "desc": "MIDLANDS LOGISTICS PAY", "credit": "2040.00", "debit": "0.00"},
+        {"date": "2026-07-25", "desc": "MIDLANDS LOGISTICS PAY", "credit": "2040.00", "debit": "0.00"},
+        {"date": "2026-08-25", "desc": "MIDLANDS LOGISTICS PAY", "credit": "2040.00", "debit": "0.00"},
+        {"date": "2026-09-25", "desc": "MIDLANDS LOGISTICS PAY", "credit": "2030.00", "debit": "0.00"},
+        {"date": "2026-10-25", "desc": "MIDLANDS LOGISTICS PAY", "credit": "2040.00", "debit": "0.00"},
+        {"date": "2026-11-10", "desc": "MIDLANDS LOGISTICS PAY", "credit": "2040.00", "debit": "0.00"}
+      ]
+    }
+  ],
+  "cohabitation_items": []
+}

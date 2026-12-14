@@ -1,0 +1,31 @@
+{
+  "case_slug": "cat-d-dip-below-floor",
+  "case_ref": "CODA-2026-0003",
+  "application_type": "Entry Clearance",
+  "target_app_date": "2026-12-10",
+  "threshold_amount": "29000.00",
+  "threshold_currency": "GBP",
+  "financial_category": "cat_d_cash_savings",
+  "sponsor_name": "SYNTHETIC SPONSOR THREE",
+  "applicant_name": "SYNTHETIC APPLICANT THREE",
+  "savings_account": {
+    "bank_name": "Barclays Savings",
+    "account_last4": "7744",
+    "holder_role": "joint",
+    "currency": "GBP",
+    "immediately_accessible": true,
+    "signed_source_of_funds": true,
+    "statement_format": "official_stationery",
+    "is_stamped": true,
+    "has_bank_letter": false,
+    "statement_date": "2026-12-01",
+    "holding_start_date": "2026-05-15",
+    "opening_balance": "90000.00",
+    "transactions": [
+      {"date": "2026-06-15", "desc": "INTEREST CREDIT", "credit": "150.00", "debit": "0.00"},
+      {"date": "2026-09-14", "desc": "TEMP CAR REPAIR TRANSFER", "credit": "0.00", "debit": "2950.00"},
+      {"date": "2026-09-15", "desc": "REPLACEMENT DEPOSIT", "credit": "3500.00", "debit": "0.00"},
+      {"date": "2026-11-28", "desc": "INTEREST CREDIT", "credit": "180.00", "debit": "0.00"}
+    ]
+  }
+}

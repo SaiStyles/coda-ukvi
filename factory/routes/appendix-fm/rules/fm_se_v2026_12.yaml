@@ -1,0 +1,101 @@
+# SOLE SOURCE OF TRUTH for UK Appendix FM / Appendix FM-SE V1 Rule Pack
+# Never duplicate thresholds or GOV.UK paragraphs inside stage CONTEXT.md files.
+
+jurisdiction: "UK"
+route_pack_id: "appendix-fm"
+rule_pack_version: "fm_se_v2026_12"
+rule_engine_version: "v2026_12"
+effective_from: "2024-04-11"
+last_verified_date: "2026-12-14"
+primary_source_url: "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-fm-se-family-members-specified-evidence"
+
+thresholds:
+  standard_mir:
+    amount: "29000.00"
+    currency: "GBP"
+    label: "Standard Minimum Income Requirement (post-11 Apr 2024)"
+    govuk_ref: "Appendix FM E-ECP.3.1 / E-LTRP.3.1"
+  transitional_mir:
+    amount: "18600.00"
+    currency: "GBP"
+    label: "Transitional MIR (first granted partner route before 11 Apr 2024)"
+    govuk_ref: "Appendix FM E-LTRP.3.5-3.8 (transitional; child additions capped at £29,000)"
+  user_editable: true
+
+freshness_28_day:
+  max_age_days: 28
+  applies_to:
+    - payslip
+    - bank_statement
+    - savings_account
+    - employer_letter
+  govuk_ref: "Appendix FM-SE para 1(l)"
+  govuk_url: "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-fm-se-family-members-specified-evidence"
+
+electronic_bank_statement:
+  require_stamp_or_headed_letter: true
+  govuk_ref: "Appendix FM-SE para 1(a)(v)"
+  govuk_url: "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-fm-se-family-members-specified-evidence"
+
+category_a_salaried:
+  min_employment_months: 6
+  required_consecutive_payslips: 6
+  calculation_method: "lowest_monthly_gross_x_12"
+  bank_credit_tolerance_gbp: "0.01"
+  bank_credit_lag_days_min: -2
+  bank_credit_lag_days_max: 7
+  employer_letter_required_fields:
+    - employment_and_gross_annual_salary
+    - length_of_employment
+    - period_at_current_salary_level
+    - type_of_employment
+  govuk_ref_employer_letter: "Appendix FM-SE para 2(b) & para 1(bb)(ii)"
+  govuk_ref_calculation: "Appendix FM-SE para 13(a)(i)"
+
+category_a_non_salaried:
+  min_employment_months: 6
+  required_consecutive_payslips: 6
+  calculation_method: "sum_6m_gross_div_6_x_12"
+  govuk_ref_calculation: "Appendix FM-SE para 13(a)(i), para 18(d) & para 18(e) (non-salaried)"
+
+category_b_employment:
+  historic_window_months: 12
+  part1_non_salaried_months: 6
+  part1_salary_tolerance_ratio: "0.98"
+  allow_cat_d_bridge_part1: true
+  allow_cat_d_bridge_part2: false
+  govuk_ref_part1: "Appendix FM-SE para 13(b)(i), para 15(a) & para 18(f) (Category B Part 1 — current level)"
+  govuk_ref_part2: "Appendix FM-SE para 15(b)(i) & para 15(b)(iv) (Category B Part 2 — 12m actual gross; no Cat D bridge)"
+
+category_d_cash_savings:
+  min_holding_months: 6
+  base_deduction_gbp: "16000.00"
+  entry_or_flr_divisor: "2.5"
+  ilr_divisor: "1.0"
+  require_oanda_spot_rate_for_fx: true
+  require_signed_source_of_funds: true
+  allowed_account_holders:
+    - applicant
+    - partner
+    - joint
+  govuk_ref_savings: "Appendix FM-SE para 11 & para 11A; Appendix FM E-ECP.3.1(b) / E-LTRP.3.1(b) / E-ILRP.1.3(1A)"
+  govuk_ref_fx: "Appendix FM-SE para 1(f) & Appendix Finance FIN 1.1-1.3"
+
+cohabitation_flrm:
+  advisory_only: true
+  window_months: 24
+  required_joint_items: 6
+  required_individual_items_per_party: 6
+  min_independent_sources: 3
+  max_gap_months: 5
+  govuk_ref: "Appendix FM E-LTRP.1.10 & Home Office 'Relationship with a partner' guidance (advisory FLR(M) checklist)"
+
+out_of_scope_triggers:
+  - cat_f_self_employment
+  - cat_g_company_director
+  - adequate_maintenance
+
+portal_bundle_limits:
+  vfs_global_max_mb: 5.0
+  ukvcas_tlscontact_max_mb: 6.0
+  safe_split_target_mb: 4.5

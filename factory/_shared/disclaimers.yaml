@@ -1,0 +1,12 @@
+version: "1.0"
+last_verified_date: "2026-12-14"
+
+non_verdict_banner: >-
+  Coda performs deterministic evidentiary consistency checks on local case data.
+  It is an open-source MIT mechanical verification tool — NOT legal advice. Always
+  verify figures against original documents and current GOV.UK Immigration Rules.
+
+bundle_only_out_of_scope_banner: >-
+  OUT-OF-SCOPE FINANCIAL CATEGORY DETECTED — Automated Category A/B/D statutory financial
+  calculations were NOT performed. Documents have been sorted, cleaned, and indexed
+  only; financial calculations must be completed manually.

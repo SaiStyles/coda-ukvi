@@ -1,0 +1,24 @@
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+.DS_Store
+
+# Generated synthetic test PDFs (never commit binary PDFs!)
+fixtures/.build/
+
+# Secrets & local env
+.env
+.env.*
+!.env.example
+
+# Local runtime artifacts (L4 data never enters Git!)
+.local_storage/
+*.sqlite3
+*.log
+tmp/

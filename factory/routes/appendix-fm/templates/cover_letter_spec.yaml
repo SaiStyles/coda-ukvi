@@ -1,0 +1,31 @@
+version: "1.0"
+document_title: "REPRESENTATIONS IN SUPPORT OF APPENDIX FM PARTNER APPLICATION"
+sections:
+  - heading: "1. Introduction & Applicant Details"
+    kind: "deterministic_fact_table"
+    fields:
+      - case_ref
+      - application_type
+      - target_app_date
+      - financial_category
+      - threshold_display
+  - heading: "2. Legal Submissions & Background"
+    kind: "solicitor_placeholder"
+    placeholder: "[SOLICITOR TO DRAFT: Relationship background, immigration history, and substantive Appendix FM legal submissions.]"
+  - heading: "3. Financial Requirement Schedule (Verified Figures)"
+    kind: "deterministic_checks_table"
+    include_groups:
+      - financial_cat_a
+      - financial_cat_b
+      - financial_cat_d
+      - freshness_28_day
+      - bank_authentication
+  - heading: "4. Cohabitation Evidence Schedule (If FLR(M) / ILR / SET(M))"
+    kind: "deterministic_checks_table"
+    include_groups:
+      - cohabitation_flrm
+  - heading: "5. Discretion, Exceptions & Additional Submissions"
+    kind: "solicitor_placeholder"
+    placeholder: "[SOLICITOR TO DRAFT: Any EX.1 exceptions, evidential flexibility (para D), or explanatory notes on flagged items.]"
+  - heading: "6. Indexed Schedule of Enclosed Evidence"
+    kind: "deterministic_bundle_index"
