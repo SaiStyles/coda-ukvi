@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/coda-ukvi-banner.png" alt="Coda UKVI" width="760">
+</p>
+
 # Coda UKVI
 
 **Local-first, agent-native UK Partner Visa evidence auditor (`Appendix FM & FM-SE` — Spouse, Civil Partner, Unmarried Partner & Fiancé(e) across Entry Clearance, FLR(M), ILR/SET(M)) and `<5 MB` VFS / `6 MB` UKVCAS PDF bundler.**
